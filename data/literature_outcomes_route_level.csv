@@ -1,0 +1,21 @@
+add,route,obs,id,doi
+Cu,H$_2$ sintering,yes,P004,10.1016/j.jallcom.2016.03.027
+Cu,H$_2$ sintering,yes,P018,10.1007/s12598-012-0522-7
+Cu,H$_2$ sintering,yes,P213,10.1007/s11661-001-0077-y
+Cu,H$_2$ sintering,yes,P214,10.1016/j.ijrmhm.2013.09.012
+Cu,H$_2$ sintering,yes,P237,10.1016/j.msea.2024.147276
+Cu,SPS,no,P228,10.1016/j.jallcom.2023.168740
+Cu,SPS,no,P247,10.4313/JKEM.2016.29.8.516
+Cu,SPS,other,P243,10.18323/2073-5073-2019-3-40-46
+Cu,Arc melting,no,P032,10.1007/s11669-017-0604-1
+Cu,Arc melting,no,P116,10.1016/j.matchemphys.2010.08.068
+K,H$_2$ sintering,yes,P024,10.1007/bf02656576
+K,H$_2$ sintering,yes,P029,10.1007/s11661-002-0323-y
+Si,H$_2$ sintering,no,P122,10.1016/j.msea.2006.07.153
+Si,Hot press / HIP,no,P122,10.1016/j.msea.2006.07.153
+Si,H$_2$ sintering,other,P035,10.1007/s11837-011-0206-z
+Si,Arc melting,yes,P146,10.1016/s0966-9795(00)00113-8
+HfC,H$_2$ sintering,other,P096,10.1016/j.jallcom.2016.06.282
+HfC,H$_2$ sintering,other,P113,10.1016/j.matchar.2013.01.001
+TiC,Hot press / HIP,other,P143,10.1016/s0263-4368(96)00031-5
+Re,EB / zone melting,yes,P161,10.1063/1.1656047

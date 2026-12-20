@@ -1,0 +1,256 @@
+id,route,Tmax,hold,atm,adds,loss,coarsen,psize,status,doi,routes,families
+P001,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1250.0,2 h,hydrogen,"['Cu 30 wt%', 'Fe 0.4-2.2 wt%']",nr,nr,,read,10.1016/j.matdes.2009.09.014,Mechanical alloying / ball milling,Cu/Ag/Au
+P002,"['laser or EB additive manufacturing (LPBF, DED)']",,melt,nr,['Mo 25 wt% in Cu'],nr,yes,,read,10.1016/j.jmatprotec.2026.119484,Infiltration; Additive manufacturing; Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P003,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1150.0,2 h,hydrogen,['Cu 15 wt%'],nr,yes,about 100 nm (powder),read,10.1016/j.jallcom.2008.09.097,"Press+sinter (conventional PM); Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)",Cu/Ag/Au
+P004,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1200.0,2 h,hydrogen,['Cu 30 wt%'],yes,yes,,read,10.1016/j.jallcom.2016.03.027,"Press+sinter (conventional PM); Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)",
+P005,['other'],,,nr,"['Ni', 'Pd', 'Co', 'Fe']",nr,nr,,read,10.1016/j.cossms.2008.12.001,Press+sinter (conventional PM),"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P006,['other'],,,nr,['29 metallic dopants'],nr,nr,,read,10.1016/j.actamat.2016.07.005,Coating/thin film,Ni/Co/Fe/Pd activators; W/Re/Nb/Ta solid solution
+P007,['other'],,,nr,"['Nb', 'Ti', 'Cu', 'Re', 'Ta', 'Zr', 'Hf']",nr,nr,,read,,,
+P008,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1150.0,3 h,hydrogen,['Cu 25 wt%'],nr,yes,,read,10.1016/j.ijrmhm.2025.107131,Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P009,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1200.0,4 h,hydrogen,['Cu 30 wt%'],nr,nr,,read,10.1016/j.matchar.2025.114947,SPS / field-assisted; Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P010,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",1050.0,5 min,nr,['Cu 10-40 wt%'],nr,nr,,read,10.36410/jcpr.2025.26.6.909,SPS / field-assisted; Infiltration; Welding/joining/brazing; Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P011,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",,,nr,['La2O3'],nr,yes,~80 nm,read,10.1038/NMAT3544,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P012,,,,,,,,,"skipped: copyright transfer agreement, not a research text",,,
+P013,,,,,,,,,"skipped: copyright transfer agreement, not a research text",,,
+P014,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",,,argon,"['Cu 70 mass%', 'Cu 60 mass%']",nr,nr,,read,10.4028/www.scientific.net/MSF.1016.113,SPS / field-assisted; Mechanical alloying / ball milling,
+P015,['other'],950.0,,nr,['Cu 5-50 wt%'],nr,nr,,read,10.1007/bf02841703,Press+sinter (conventional PM); Hot pressing / HIP; SPS / field-assisted; Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling; Coating/thin film,Cu/Ag/Au
+P016,['other'],,,nr,,nr,nr,,read,,,
+P017,['other'],,,nr,['Ta'],nr,nr,,read,10.1103/PhysRevB.69.020103,,"Carbides (TZM, MHC, TiC, ZrC)"
+P018,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1350.0,2 h,hydrogen,"['Cu 18 wt%', 'Ni 1-2.5 wt%']",yes,nr,,read,10.1007/s12598-012-0522-7,Welding/joining/brazing,Cu/Ag/Au
+P020,['other'],,,nr,['Cu'],nr,nr,,read,10.1002/adem.202201712,Hot pressing / HIP; Welding/joining/brazing; Mechanical alloying / ball milling; Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P021,['other'],,,nr,,nr,nr,,read,10.1002/adem.202400269,,"Carbides (TZM, MHC, TiC, ZrC)"
+P022,['other'],,,nr,"['Si', 'B']",nr,nr,,read,10.1002/adma.201200764,Hot pressing / HIP; Melting (arc/EB/vacuum); Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Silicides / Mo-Si-B"
+P023,['other'],,,nr,['Si'],nr,nr,,read,10.1007/bf00198149,,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P024,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing', 'hot pressing/HIP']",2200.0,30 min,hydrogen,"['K 0.29 wt%', 'Si 0.2 wt%']",yes,yes,,read,10.1007/bf02656576,Hot pressing / HIP; Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P025,['other'],,,nr,['Ag'],nr,nr,,read,10.1007/bf02841714,,
+P026,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1400.0,,hydrogen,['ZrO2'],nr,yes,nanometer range,read,10.1007/s00339-016-9743-1,"Thermomechanical (rolling/forging/swaging/extrusion); Chemical/powder synthesis (sol-gel, co-reduction, spray)","Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P027,['other'],,,nr,"['Zr', 'Si']",nr,nr,,read,10.1007/s10853-015-9494-y,Welding/joining/brazing,Silicides / Mo-Si-B
+P028,"['other', 'rolling/forging/annealing']",1100.0,1-3 h,vacuum,['Ni coating 7-8 um'],nr,nr,,read,10.1007/s11182-011-9497-3,Coating/thin film,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P029,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",2350.0,30 min,hydrogen,"['Al 82 ppm', 'Si 250 ppm', 'K 105 ppm']",yes,nr,~0.3 um bubbles,read,10.1007/s11661-002-0323-y,Thermomechanical (rolling/forging/swaging/extrusion),K-doping / C / B
+P030,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",1450.0,5 min,nr,"['La2O3', 'La2Zr2O7']",nr,nr,,read,10.1007/s11665-024-10300-4,SPS / field-assisted; Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Pure Mo"
+P031,['other'],,,nr,['Re'],nr,nr,,read,10.1007/s11669-010-9787-4,,W/Re/Nb/Ta solid solution
+P032,"['arc melting', 'rolling/forging/annealing']",900.0,60 days,vacuum,"['Cu', 'Ti']",no,nr,,read,10.1007/s11669-017-0604-1,Melting (arc/EB/vacuum); Coating/thin film,Cu/Ag/Au
+P033,['other'],,,nr,"['W', 'Ta', 'Ti', 'Nb', 'Re', 'Zr']",nr,nr,,read,10.1007/s11771-021-4584-2,Coating/thin film,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P034,"['press-and-sinter', 'rolling/forging/annealing']",2250.0,3.5 h,hydrogen,['Re 47.5 wt.%'],nr,nr,,read,10.1007/s11837-003-0171-2,Thermomechanical (rolling/forging/swaging/extrusion),"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Pure Mo"
+P035,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1200.0,12 hours,hydrogen,"['Mo2B', 'SiO2', 'SrAl2Si2O8', 'BN']",yes,nr,,read,10.1007/s11837-011-0206-z,"Chemical/powder synthesis (sol-gel, co-reduction, spray); Coating/thin film",Silicides / Mo-Si-B
+P036,['other'],,,nr,[],nr,nr,,read,10.1007/s11837-012-0431-0,Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P037,['other'],,,nr,"['Si', 'B']",nr,nr,,read,10.1007/s11837-013-0770-5,,Silicides / Mo-Si-B
+P038,"['press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing', 'electron-beam or zone melting']",,melt,vacuum,"['Re 8, 15, 25 nominal']",nr,nr,,read,10.1016/0001-6160(70)90132-x,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P039,"['arc melting', 'rolling/forging/annealing']",,1 h,vacuum,"['Hf', 'Ta', 'W', 'Re', 'Os', 'Ir', 'Pt']",nr,nr,,read,10.1016/0022-5088(72)90201-9,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P040,"['arc melting', 'rolling/forging/annealing']",,1 h,vacuum,"['Re 2-23 at%', 'Os', 'Ir', 'Pt', 'Ta 6.5 at%', 'Hf 1.9-8.7 at%']",nr,nr,,read,10.1016/0022-5088(75)90033-8,Melting (arc/EB/vacuum),"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P041,"['arc melting', 'rolling/forging/annealing']",2100.0,,nr,"['Ti 1.0 wt%', 'Zr 0.9 wt%', 'Hf 1.8 wt%', 'C 0.08-0.11 wt%', 'N 0.12-0.15 wt%']",nr,nr,,read,10.1016/0026-0800(68)90002-5,Melting (arc/EB/vacuum),"Carbides (TZM, MHC, TiC, ZrC)"
+P042,['other'],,,nr,,nr,nr,,read,10.1016/0079-6425(79)90003-3,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P043,['other'],,,vacuum,['Ag'],nr,nr,,read,10.1016/0168-583x(96)00136-x,,"Carbides (TZM, MHC, TiC, ZrC)"
+P044,['other'],,,nr,,nr,nr,,read,10.1016/0263-4368(91)90028-M,Melting (arc/EB/vacuum),W/Re/Nb/Ta solid solution
+P045,['other'],,,nr,,nr,nr,,read,10.1016/0378-4363(80)90054-6,,"Carbides (TZM, MHC, TiC, ZrC)"
+P046,"['induction/levitation melting', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing', 'welding/joining']",,,vacuum,"['Ti', 'Zr', 'C']",nr,no,"13.4-16.4 nm (PM), 33.1-46.3 nm (VM)",read,10.1016/0921-5093(93)90447-m,Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing,"Carbides (TZM, MHC, TiC, ZrC)"
+P047,['other'],,,nr,,nr,nr,,read,10.1016/0956-7151(94)90136-8,,"Carbides (TZM, MHC, TiC, ZrC)"
+P048,['other'],,,argon,,nr,nr,,read,10.1016/j.actamat.2005.06.025,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P049,['other'],1475.0,2 h,nr,['Ni 0.05-1.0 at%'],nr,nr,,read,10.1016/j.actamat.2007.01.017,Press+sinter (conventional PM); Coating/thin film,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P050,"['arc melting', 'rolling/forging/annealing']",1600.0,150 h,nr,"['Si 10 at%', 'B 20 at%', 'Re 5 at%']",nr,yes,,read,10.1016/j.actamat.2008.07.015,Coating/thin film,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P051,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2008.07.018,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P052,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2008.07.041,,"Carbides (TZM, MHC, TiC, ZrC)"
+P053,['ball milling/mechanical alloying'],,5-50 h milling,nr,"['Mo 10 wt.% in Cu', 'Cr-50 wt.% Mo', 'Cu-20 wt.% Cr(Mo)']",nr,nr,,read,10.1016/j.actamat.2008.08.013,Mechanical alloying / ball milling; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P054,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)', 'hot pressing/HIP']",1500.0,4 h,hydrogen,"['Si 1.5 at.%', 'Y2O3', 'Zr (as ZrH2)']",nr,nr,,read,10.1016/j.actamat.2009.04.040,Press+sinter (conventional PM); Mechanical alloying / ball milling; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Silicides / Mo-Si-B"
+P055,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2014.12.053,,"Carbides (TZM, MHC, TiC, ZrC)"
+P056,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2015.05.004,,"Carbides (TZM, MHC, TiC, ZrC)"
+P057,['other'],,,nr,[],nr,nr,,read,,,
+P058,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2016.08.048,Coating/thin film,"Ni/Co/Fe/Pd activators; W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P059,"['press-and-sinter (H2 or vacuum furnace)', 'hot pressing/HIP', 'arc melting', 'rolling/forging/annealing']",1600.0,100 h,argon,"['Ti (various at.%)', 'Si']",nr,nr,,read,10.1016/j.actamat.2017.02.066,Melting (arc/EB/vacuum),"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P060,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2017.09.019,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P061,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2019.12.030,,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P062,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2020.11.020,,"Carbides (TZM, MHC, TiC, ZrC)"
+P063,"['ball milling/mechanical alloying', 'press-and-sinter', 'rolling/forging/annealing']",1900.0,4 h,hydrogen,['ZrC 0.6'],nr,nr,54 nm average (169 nm at grain boundaries),read,10.1016/j.actamat.2022.117725,Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P064,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2022.118440,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P065,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2023.119387,Welding/joining/brazing; Coating/thin film,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P066,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2024.119820,,"Carbides (TZM, MHC, TiC, ZrC)"
+P067,['other'],,,nr,[],nr,nr,,read,10.1016/j.actamat.2025.120725,,"Carbides (TZM, MHC, TiC, ZrC)"
+P068,['other'],1000.0,15 h,nr,['Cu'],yes,yes,,read,10.1016/j.actamat.2025.120889,Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P069,['other'],,,nr,[],nr,nr,,read,10.1016/j.apsusc.2020.146817,Infiltration; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Carbon nano (graphene, CNT, diamond)"
+P070,['other'],,,nr,[],nr,nr,,read,10.1016/j.calphad.2013.08.002,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P071,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1900.0,3 h,nr,['alpha-Al2O3 0.64-2.55 vol.%'],nr,yes,,read,10.1016/j.ceramint.2020.01.038,"Melting (arc/EB/vacuum); Thermomechanical (rolling/forging/swaging/extrusion); Chemical/powder synthesis (sol-gel, co-reduction, spray)","Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Pure Mo"
+P072,['other'],,,nr,[],nr,nr,,read,10.1016/j.commatsci.2018.12.019,,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P073,['other'],,,nr,[],nr,nr,,read,10.1016/j.commatsci.2020.109627,,"Carbides (TZM, MHC, TiC, ZrC)"
+P074,['other'],,,nr,[],nr,nr,,read,10.1016/j.commatsci.2025.113870,Welding/joining/brazing,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P075,['other'],,,nr,[],nr,nr,,read,10.1016/j.commatsci.2025.114340,Welding/joining/brazing,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P076,"['other', 'rolling/forging/annealing']",900.0,1 h,nr,['C (diamond substrate)'],nr,nr,interlayer 110-150 nm thick,read,10.1016/j.compositesa.2020.105921,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Carbon nano (graphene, CNT, diamond)"
+P077,['press-and-sinter (H2 or vacuum furnace)'],,,nr,['Ni'],nr,nr,,read,10.1103/PhysRevB.84.014105,Press+sinter (conventional PM),"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P078,['other'],,,nr,['W 10 at.%'],nr,nr,,read,10.1016/j.cplett.2023.140895,,
+P079,['other'],,,nr,[],nr,nr,,read,10.1016/j.fusengdes.2018.03.050,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P080,,,,,,,,,the quote is not in the item,10.1016/j.ijrmhm.2005.10.003,Press+sinter (conventional PM); Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P081,"['chemical powder synthesis', 'press-and-sinter', 'rolling/forging/annealing']",1850.0,4 h,hydrogen,"['La2O3 0.9 wt%', 'La2O3 2.5 wt%']",nr,nr,,read,10.1016/j.ijrmhm.2008.06.007,Press+sinter (conventional PM),"Oxides (La2O3, Y2O3, ZrO2)"
+P082,"['chemical powder synthesis', 'ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1800.0,8 h,hydrogen,['Al2O3'],nr,nr,,read,10.1016/j.ijrmhm.2013.06.006,Hot pressing / HIP; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P083,"['welding/joining', 'rolling/forging/annealing']",900.0,30 min,hydrogen,['Cu (cladding sheets)'],nr,nr,,read,10.1016/j.ijrmhm.2015.04.019,Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing; Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P084,['other'],,,nr,[],nr,nr,,read,10.1016/j.ijrmhm.2016.07.003,,"Carbides (TZM, MHC, TiC, ZrC)"
+P085,"['chemical powder synthesis', 'SPS/field-assisted sintering']",1700.0,5 min,nr,['Y2O3 1 wt%'],nr,nr,,read,10.1016/j.ijrmhm.2021.105558,"SPS / field-assisted; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P086,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",1600.0,10 min,nr,"['La2O3 10 vol%', 'La2Zr2O7 10 vol%']",yes,nr,,read,10.1016/j.ijrmhm.2021.105717,SPS / field-assisted; Welding/joining/brazing; Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Silicides / Mo-Si-B"
+P087,['other'],1100.0,10 h,mixed,"['Ti 15 at.%', 'V 5 at.%', 'V 15 at.%', 'N (nitriding)']",nr,yes,nitrided depth about 14 um,read,10.1016/j.ijrmhm.2023.106126,,"Carbides (TZM, MHC, TiC, ZrC)"
+P088,"['press-and-sinter', 'rolling/forging/annealing']",,,nr,['B 10 ug/g'],nr,nr,,read,10.1016/j.ijrmhm.2023.106173,Thermomechanical (rolling/forging/swaging/extrusion),
+P089,['other'],,,nr,[],nr,nr,,read,10.1016/j.ijrmhm.2024.106900,"Press+sinter (conventional PM); Hot pressing / HIP; SPS / field-assisted; Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing; Additive manufacturing; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray); Coating/thin film","Cu/Ag/Au; Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P090,['other'],,,nr,[],nr,nr,,read,10.1016/j.intermet.2013.03.002,,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P091,"['ball milling/mechanical alloying', 'other']",,,nr,"['Si 6-13 at.%', 'B 5-12 at.%']",yes,nr,,read,10.1016/j.intermet.2013.10.025,Welding/joining/brazing; Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P092,"['arc melting', 'rolling/forging/annealing']",1500.0,24 h,argon,"['Ti 50 at.%', 'Si 14 at.%', 'C 6 at.%', 'B 6 at.%']",nr,yes,,read,10.1016/j.intermet.2020.106863,,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P093,"['press-and-sinter', 'rolling/forging/annealing']",1600.0,50 min,nr,"['Hf', 'C']",nr,nr,,read,10.1016/j.jallcom.2013.06.086,Melting (arc/EB/vacuum); Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P094,['other'],,,nr,"['V', 'Al']",nr,nr,,read,10.1016/j.jallcom.2014.09.144,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P095,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1050.0,1 h,mixed,['Mo 20 wt%'],nr,nr,,read,10.1016/j.jallcom.2015.06.129,Press+sinter (conventional PM); Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC)"
+P096,"['press-and-sinter', 'rolling/forging/annealing']",2041.0,,vacuum,"['Hf 0.65 at.%', 'C 0.65 at.%']",yes,yes,,read,10.1016/j.jallcom.2016.06.282,Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P097,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1400.0,,nr,['ZrO2 up to 1.5%'],nr,no,,read,10.1016/j.jallcom.2018.07.214,"Thermomechanical (rolling/forging/swaging/extrusion); Chemical/powder synthesis (sol-gel, co-reduction, spray)","Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Pure Mo"
+P098,['other'],500.0,10 min,vacuum,['Cu'],nr,yes,,read,10.1016/j.jallcom.2018.12.250,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P099,"['other', 'rolling/forging/annealing']",1600.0,100 h,vacuum,['W'],nr,nr,,read,10.1016/j.jallcom.2019.152975,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P100,"['other', 'rolling/forging/annealing']",250.0,1 h,vacuum,['Cu 45 at%'],nr,no,,read,10.1016/j.jallcom.2023.169982,Mechanical alloying / ball milling; Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P101,"['ball milling/mechanical alloying', 'arc melting', 'rolling/forging/annealing']",1200.0,168 h,nr,"['Y2O3', 'ZrO2', 'Zr', 'Mo2Zr']",nr,nr,,read,10.1016/j.jallcom.2023.171505,Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P102,['other'],,,nr,[],nr,nr,,read,10.1016/j.jallcom.2024.177099,"SPS / field-assisted; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P103,"['press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",2000.0,8 h,hydrogen,"['HfC 0.2 wt%', 'HfC 0.5 wt%']",nr,nr,,read,10.1016/j.jallcom.2025.180600,Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P104,['welding/joining'],800.0,60 min,vacuum,['Ti interlayer ~5 um'],nr,nr,,read,10.1016/j.jmapro.2021.12.010,"Welding/joining/brazing; Chemical/powder synthesis (sol-gel, co-reduction, spray); Coating/thin film","Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P105,['other'],,,nr,[],nr,nr,,read,10.1080/10826076.2019.1659150,,"Carbides (TZM, MHC, TiC, ZrC)"
+P106,['other'],927.0,,nr,['Cu'],nr,nr,,read,10.1016/j.jmrt.2025.08.028,Thermomechanical (rolling/forging/swaging/extrusion),"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P107,"['other', 'welding/joining', 'rolling/forging/annealing']",950.0,8 h,hydrogen,['Cu ion implant 2e17 ions/cm2'],nr,nr,12 nm,read,10.1016/j.jmst.2017.10.009,Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC)"
+P108,"['welding/joining', 'ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1000.0,3 h,hydrogen,['Ag 50 at%'],nr,yes,,read,10.1016/j.jmst.2020.04.083,Welding/joining/brazing; Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P109,['other'],,,nr,"['La2O3', 'Y2O3', 'Al2O3', 'ZrO2', 'TiC', 'ZrC']",nr,nr,,read,10.1016/j.jmst.2023.03.026,"Press+sinter (conventional PM); SPS / field-assisted; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2); Silicides / Mo-Si-B"
+P110,['other'],,,nr,[],nr,nr,,read,10.1016/j.jnucmat.2007.02.001,Welding/joining/brazing,"Carbides (TZM, MHC, TiC, ZrC)"
+P111,['other'],,,nr,['La2O3'],nr,nr,,read,10.1016/j.jnucmat.2015.08.013,Coating/thin film,"Oxides (La2O3, Y2O3, ZrO2)"
+P112,['other'],,,nr,"['3d, 4d, 5d transition elements']",nr,nr,,read,10.1016/j.jnucmat.2019.151805,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P113,['press-and-sinter (H2 or vacuum furnace)'],,,hydrogen,"['Hf 0.64 at.%', 'C 0.65 at.%']",yes,nr,HfO2 up to 15 um,read,10.1016/j.matchar.2013.01.001,Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P114,"['press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1800.0,,hydrogen,['K'],nr,nr,,read,10.1016/j.mat,Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); K-doping / C / B; Pure Mo"
+P115,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",,,hydrogen,['ZrTiO4 2.5 wt%'],nr,no,,read,10.1016/j.matchar.2023.113455,Press+sinter (conventional PM); Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P116,"['arc melting', 'rolling/forging/annealing']",1300.0,15 days,argon,"['Cu', 'Ni']",no,nr,,read,10.1016/j.matchemphys.2010.08.068,Coating/thin film,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P117,['other'],,,argon,['Mo 8 wt.%'],nr,nr,,read,10.1016/j.matchemphys.2011.03.047,Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC)"
+P118,"['welding/joining', 'hot pressing/HIP']",850.0,30 min,vacuum,['Ni interlayer 10 um'],yes,nr,,read,10.1016/j.matdes.2012.02.032,Welding/joining/brazing; Coating/thin film,"Cu/Ag/Au; Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P119,"['press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",,,nr,"['K 19 ppm', 'O 31 ppm']",nr,nr,,read,10.1016/j.matdes.2017.09.019,Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P120,['ball milling/mechanical alloying'],,75 h,argon,"['Mo 1, 5, 8 at.%']",nr,yes,,read,10.1016/j.mat,Welding/joining/brazing; Mechanical alloying / ball milling,
+P121,['other'],50.0,,argon,['Cu'],nr,nr,,read,10.1016/j.matlet.2023.135074,Welding/joining/brazing; Coating/thin film,
+P122,"['press-and-sinter (H2 or vacuum furnace)', 'hot pressing/HIP', 'rolling/forging/annealing']",2000.0,10 h,hydrogen,"['Si 0.1 wt%', 'Si 0.5 wt%', 'Si 1.0 wt%']",no,nr,,read,10.1016/j.msea.2006.07.153,Hot pressing / HIP,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P123,['other'],800.0,48 h,vacuum,['Cu'],nr,yes,Cu pockets 25 nm; Mo grains 100-120 nm,read,10.1016/j.msea.2007.01.037,Welding/joining/brazing; Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P124,['ball milling/mechanical alloying'],,50 h,argon,"['Mo 5 wt%', 'Mo 8 wt%']",nr,nr,,read,10.1016/j.msea.2012.03.105,Welding/joining/brazing; Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC)"
+P125,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1900.0,6 h,hydrogen,"['La2O3 0.5, 1.0, 1.5, 2.0 wt%']",nr,yes,,read,10.1016/j.msea.2015.05.032,,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P126,['other'],700.0,,vacuum,['Cu ~50 at%'],nr,nr,Mo precipitates <10 nm,read,10.1016/j.msea.2020.139891,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P127,['other'],,,argon,['Cu'],nr,nr,,read,10.1016/j.msea.2022.142776,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P128,['other'],,,nr,['Re x=0.0625-0.5'],nr,nr,,read,10.1016/j.mtcomm.2023.107796,Welding/joining/brazing,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Pure Mo"
+P129,['other'],,,nr,[],nr,nr,,read,10.1016/j.mtla.2022.101362,,"Carbides (TZM, MHC, TiC, ZrC)"
+P130,['other'],,,nr,['Re'],nr,nr,,read,10.1016/j.nimb.2024.165525,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P131,['other'],,,nr,['Re'],nr,nr,,read,10.1016/j.physb.2024.416401,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P132,['other'],,,nr,[],nr,nr,,read,10.1016/j.pmatsci.2016.11.001,,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P133,['other'],,,nr,"['Re 25 at%', 'Nb', 'V', 'Tc']",nr,nr,,read,10.1016/j.scriptamat.2004.09.034,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P134,"['other', 'rolling/forging/annealing']",1200.0,300 h,nr,"['Si 3 at.%', 'B 1.3 at.%', 'Si 6 at.%', 'B 8 at.%']",no,nr,,read,10.1016/j.scriptamat.2009.09.008,Thermomechanical (rolling/forging/swaging/extrusion),Silicides / Mo-Si-B
+P135,['other'],,,nr,[],nr,nr,,read,10.1016/j.scriptamat.2015.09.041,,"Carbides (TZM, MHC, TiC, ZrC)"
+P136,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1800.0,2 h,nr,"['Ni 0-6 at.%', 'Nb', 'Ta', 'W']",nr,nr,,read,10.1016/j.scriptamat.2023.115777,Press+sinter (conventional PM); SPS / field-assisted,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P137,['other'],,,nr,['TiC'],nr,nr,,read,10.1016/j.surfcoat.2015.06.009,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P138,['other'],327.0,10 min,vacuum,['Au substrate'],nr,no,1-2 atomic layers high clusters,read,10.1016/j.susc.2005.07.028,,"Carbides (TZM, MHC, TiC, ZrC)"
+P139,['other'],800.0,,vacuum,['Cu 45 at.%'],nr,yes,bilayer ~16-32 nm,read,10.1016/j.tsf.2017.12.013,Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P140,['rolling/forging/annealing'],,,nr,"['K 4-19 ug/g', 'W 120-140 ug/g']",nr,nr,,read,10.1016/j.ultramic.2015.05.014,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Pure Mo"
+P141,['other'],2200.0,3 h,vacuum,['Co tracer'],nr,nr,,read,10.1016/s0036-9748(88)80257-6,Press+sinter (conventional PM),Ni/Co/Fe/Pd activators
+P142,['other'],,,nr,[],nr,nr,,read,10.1016/s0039-6028(98)00363-x,,"Carbides (TZM, MHC, TiC, ZrC)"
+P143,"['ball milling/mechanical alloying', 'hot pressing/HIP', 'rolling/forging/annealing']",2000.0,3.6 ks,hydrogen,"['Ti 0.670 wt%', 'C 0.470 wt%', 'TiC']",yes,yes,"0.3 um at 1800°C, 0.7 um at 2000°C",read,10.1016/s0263-4368(96)00031-5,Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC)"
+P144,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1850.0,4 h,hydrogen,['La2O3 1.02 wt%'],nr,nr,,read,10.1016/s0263-4368(99)00030-x,,Pure Mo
+P145,"['chemical powder synthesis', 'press-and-sinter']",1750.0,180 min,mixed,['Re 5-95 wt.%'],nr,nr,,read,10.1016/s0924-0136(03)00342-x,,W/Re/Nb/Ta solid solution
+P146,"['arc melting', 'induction/levitation melting', 'rolling/forging/annealing']",2097.0,0.5 h,nr,"['Si', 'B (11B)']",yes,nr,,read,10.1016/s0966-9795(00)00113-8,,Silicides / Mo-Si-B
+P147,['other'],,,nr,['Si'],nr,nr,,read,10.1016/s0966-9795(98)00018-1,,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P148,"['chemical powder synthesis', 'ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1600.0,3 h,nr,['Y2O3 1 wt%'],nr,nr,105 nm and 322 nm spheres; ~100 nm rods,read,10.1016/S1003-6326(22,SPS / field-assisted,"Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P149,"['electron-beam or zone melting', 'rolling/forging/annealing']",1350.0,30 min,vacuum,['Ni foil'],nr,nr,MoNi layer ~8 um,read,10.1016/s1359-6454(00)00157-9,,Ni/Co/Fe/Pd activators
+P150,['other'],,,nr,[],nr,nr,,read,10.1016/s1359-6454(01)00287-7,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P151,['other'],1200.0,24 h,hydrogen,['Ni 0.4 wt%'],yes,nr,,read,10.1016/s1359-6462(99)00344-9,Press+sinter (conventional PM),Ni/Co/Fe/Pd activators
+P152,['other'],,,nr,['Ag'],nr,nr,,read,10.1021/acs.langmuir.2c02884,,
+P153,['other'],,,vacuum,['Ag'],nr,nr,,read,10.1021/jp052847t,,"Carbides (TZM, MHC, TiC, ZrC)"
+P154,['other'],,,nr,[],nr,nr,,read,10.1038/s41467-019-12452-7,Melting (arc/EB/vacuum),"Carbides (TZM, MHC, TiC, ZrC)"
+P155,['other'],,,nr,[],nr,nr,,read,10.1038/s41467-020-20083-6,,"Carbides (TZM, MHC, TiC, ZrC)"
+P156,['other'],,,nr,[],nr,nr,,read,10.1038/s41524-020-0339-0,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P157,['other'],,,nr,[],nr,nr,,read,10.1038/s41524-023-00993-x,,"Carbides (TZM, MHC, TiC, ZrC)"
+P158,['other'],,,nr,[],nr,nr,,read,10.1038/s41598-020-74065-1,,
+P159,"['electron-beam or zone melting', 'welding/joining', 'rolling/forging/annealing']",2227.0,,mixed,"['O (doping, 0.3-1.1 at. ppm)']",nr,nr,,read,10.1051/jphyscol:1988548,Melting (arc/EB/vacuum); Welding/joining/brazing,
+P160,"['other', 'rolling/forging/annealing']",800.0,1 h,vacuum,['Cu 0.6 nm layers'],nr,nr,2.0±0.5 nm,read,10.1063/1.1649795,Coating/thin film,
+P161,"['press-and-sinter', 'rolling/forging/annealing', 'electron-beam or zone melting']",,melt,nr,"['Re 7.0 at.%', 'Re 16.6 at.%', 'Re 26.9 at.%']",yes,nr,,read,10.1063/1.1656047,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P162,"['press-and-sinter (H2 or vacuum furnace)', 'electron-beam or zone melting']",,melt,vacuum,"['Nb (Nb-Mo series, 0-100%)']",nr,nr,,read,10.1063/1.1661712,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P163,['other'],,,nr,[],nr,nr,,read,10.1063/1.3276908,,
+P164,['other'],,,vacuum,['Cu 5-90 at.%'],nr,nr,,read,10.1063/1.3483953,Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC)"
+P165,['other'],,,nr,"['Re', 'HfC', 'ZrC']",nr,nr,,read,10.1063/1.3624580,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P166,['other'],610.0,30 min,vacuum,['Cu 17-75 at.%'],nr,nr,,read,10.1063/1.365744,,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P167,['other'],,,nr,"['Si', 'B']",nr,nr,,read,10.1063/1.4809539,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P168,['other'],,,nr,[],nr,nr,,read,10.1063/1.4913420,,"Carbides (TZM, MHC, TiC, ZrC)"
+P169,['other'],800.0,100 min,vacuum,[],nr,nr,,read,10.1063/5.0019907,Coating/thin film,
+P170,"['other', 'rolling/forging/annealing']",850.0,100 min,vacuum,['Cu (nanomultilayer)'],nr,yes,,read,10.1080/14686996.2024.2357536,Welding/joining/brazing; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P171,['other'],750.0,,nr,['Cu 50 at.%'],nr,yes,Mo grains 35 nm x 110 nm; Mo particles 5.2 nm in Cu-rich layers,read,10.1080/21663831.2018.1431315,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P172,['other'],610.0,30 min,vacuum,"['Cu (Cu28Mo72, Cu75Mo25)']",nr,nr,,read,10.1088/0256-307x143010,,Cu/Ag/Au
+P173,['other'],,,nr,['Re'],nr,nr,,read,10.1088/0953-8984/22/3/035402,,W/Re/Nb/Ta solid solution
+P174,['other'],,,nr,[],nr,nr,,read,10.1088/0965-0393/24/3/035013,,"Carbides (TZM, MHC, TiC, ZrC)"
+P175,['other'],,,nr,[],nr,nr,,read,10.1088/0965-0393/24/8/085009,,
+P176,['other'],,,nr,[],nr,nr,,read,10.1088/1361-651X/ab4969,,"Carbides (TZM, MHC, TiC, ZrC)"
+P177,['other'],,,nr,"['B', 'C', 'N', 'O', 'H']",nr,nr,,read,10.1103/PhysRevB.67.224101,,"Carbides (TZM, MHC, TiC, ZrC)"
+P178,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.69.094115,,"Carbides (TZM, MHC, TiC, ZrC)"
+P179,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.80.224104,,"Carbides (TZM, MHC, TiC, ZrC)"
+P180,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.87.054114,,"Carbides (TZM, MHC, TiC, ZrC)"
+P181,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.89.024104,,"Carbides (TZM, MHC, TiC, ZrC)"
+P182,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.95.094114,,"Carbides (TZM, MHC, TiC, ZrC)"
+P183,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevLett.104.195503,,"Carbides (TZM, MHC, TiC, ZrC)"
+P184,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevMaterials.1.043603,,"Carbides (TZM, MHC, TiC, ZrC)"
+P185,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.69.024202,Mechanical alloying / ball milling; Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P186,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.69.214202,,"Carbides (TZM, MHC, TiC, ZrC)"
+P187,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.71.094206,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P188,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.72.020104,,"Carbides (TZM, MHC, TiC, ZrC)"
+P189,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.72.134107,,"Carbides (TZM, MHC, TiC, ZrC)"
+P190,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.72.245426,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P191,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevB.76.212104,,W/Re/Nb/Ta solid solution
+P192,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevLett.100.136102,Welding/joining/brazing,"Carbides (TZM, MHC, TiC, ZrC)"
+P193,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevLett.112.115503,,"Carbides (TZM, MHC, TiC, ZrC)"
+P194,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevLett.94.136402,,
+P195,['other'],,,nr,[],nr,nr,,read,10.1103/PhysRevMaterials.2.093609,,"Carbides (TZM, MHC, TiC, ZrC)"
+P196,['other'],,,nr,"['Re', 'Pt']",nr,nr,,read,10.1126/science.1118616,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P197,"['rolling/forging/annealing', 'other']",1000.0,1 h,nr,[],nr,nr,,read,10.1134/S0031918X10050169,,"Carbides (TZM, MHC, TiC, ZrC)"
+P198,"['other', 'rolling/forging/annealing']",500.0,12 h,nr,['Co (radiotracer)'],nr,nr,,read,10.1134/S0031918X17110126,Thermomechanical (rolling/forging/swaging/extrusion),"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC)"
+P199,"['press-and-sinter', 'rolling/forging/annealing']",,,hydrogen,"['Hf 0.65 at.-%', 'C 0.65 at.-%']",nr,nr,small HfC up to 100 nm; hafnium oxide 5-10 um,read,10.1179/0032589914z.000000000214,Melting (arc/EB/vacuum),"Carbides (TZM, MHC, TiC, ZrC)"
+P200,['other'],1300.0,3 to 1680 h,argon,['Mo 1-6 wt% (in Cu-Fe)'],nr,nr,,read,10.1361/105497100770340426,Thermomechanical (rolling/forging/swaging/extrusion),"Carbides (TZM, MHC, TiC, ZrC)"
+P201,['other'],,,nr,[],nr,nr,,read,10.1557/jmr.2018.230,,"Ni/Co/Fe/Pd activators; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P202,,,,,,,,,the quote is not in the item,10.3139/146.030233,,"Carbides (TZM, MHC, TiC, ZrC)"
+P203,['other'],1200.0,4 h,nr,[],nr,nr,,read,10.3139/146.101581,Welding/joining/brazing,Silicides / Mo-Si-B
+P204,"['arc melting', 'electron-beam or zone melting', 'rolling/forging/annealing']",1400.0,10 h,vacuum,"['Si (Mo5SiB2 stoichiometry)', 'B (Mo5SiB2 stoichiometry)']",nr,nr,,read,10.3390/cryst12111577,,"Carbides (TZM, MHC, TiC, ZrC); Silicides / Mo-Si-B"
+P205,['other'],,,argon,['Ag (film)'],nr,nr,,read,10.3390/ma11050762,Welding/joining/brazing; Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P206,['other'],,,nr,[],nr,nr,,read,10.3390/ma18143329,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC); Pure Mo"
+P207,['other'],,,nr,[],nr,nr,,read,10.3390/met12030507,,"W/Re/Nb/Ta solid solution; Carbides (TZM, MHC, TiC, ZrC)"
+P208,['other'],,,nr,[],nr,nr,,read,10.3390/met,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P209,['other'],,,nr,[],nr,nr,,read,10.3390/met15030282,Coating/thin film,"Carbides (TZM, MHC, TiC, ZrC)"
+P211,['other'],,,nr,[],nr,nr,,read,10.4028/www.scientific.net/MSF.207-209.385,,
+P212,"['chemical powder synthesis', 'SPS/field-assisted sintering']",1450.0,3 min (SPS at 950-1000 C),nr,"['Cu (from CuMoO4 precursor)', 'Mg/C reducer']",nr,yes,50-100 nm (Mo-Cu powder particles),read,10.1007/s10853-018-2787-1,"SPS / field-assisted; Welding/joining/brazing; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P213,"['press-and-sinter (H2 or vacuum furnace)', 'infiltration', 'other']",1450.0,1-8 h,hydrogen,"['Cu up to 50 vol% (e.g. Mo-18Cu, Mo-20 vol% Cu)', 'Ni 0.5 wt%', 'Co 0.5 wt%', 'Fe 0.5 wt%', 'Pd 0.5 wt%']",yes,yes,,read,10.1007/s11661-001-0077-y,Press+sinter (conventional PM); Infiltration; Thermomechanical (rolling/forging/swaging/extrusion),Cu/Ag/Au
+P214,"['chemical powder synthesis', 'ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1100.0,90 min,hydrogen,['Cu 25 wt%'],yes,yes,,read,10.1016/j.ijrmhm.2013.09.012,Press+sinter (conventional PM); Mechanical alloying / ball milling,Cu/Ag/Au
+P215,['press-and-sinter (H2 or vacuum furnace)'],1500.0,1 h,hydrogen,"['Cu 18 wt% (Mo-18Cu)', 'Ni 0.35 wt%', 'Co 0.35 wt%', 'Fe 0.35 wt%', 'Pd 0.35 wt%']",nr,yes,,read,10.1016/j.ijrmhm.2015.04.030,Press+sinter (conventional PM),Cu/Ag/Au
+P216,"['other', 'press-and-sinter (H2 or vacuum furnace)', 'infiltration']",1500.0,1 h,hydrogen,['Cu 25 wt%'],nr,nr,,read,10.1016/j.ijrmhm.2018.01.022,Press+sinter (conventional PM),Cu/Ag/Au
+P217,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1300.0,3 h,hydrogen,['Cu 10-40 wt%'],nr,yes,Mo grains 0.75-2.44 um,read,10.1016/j.ijrmhm.2020.105194,Press+sinter (conventional PM); Mechanical alloying / ball milling,Cu/Ag/Au
+P218,"['ball milling/mechanical alloying', 'hot pressing/HIP']",950.0,,vacuum,"['Cu 45 wt%', 'Al2O3 10 wt%', 'ZrO2 (milling contamination)']",nr,no,,read,10.1016/j.ijrmhm.2021.105657,Hot pressing / HIP; Welding/joining/brazing; Mechanical alloying / ball milling,"Cu/Ag/Au; Oxides (La2O3, Y2O3, ZrO2)"
+P219,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",1000.0,10 min,vacuum,['Cu 30 wt%'],nr,nr,,read,10.1016/j.ijrmhm.2024.106914,"Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P220,"['ball milling/mechanical alloying', 'other', 'infiltration']",1350.0,,nr,['Cu (infiltrated)'],nr,nr,,read,10.1016/j.ijrmhm.2025.107555,"Infiltration; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P221,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",950.0,5 min,nr,"['W 45 wt%', 'Cu 10 wt%']",nr,nr,,read,10.1016/j.intermet.2022.107488,Infiltration,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P222,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1200.0,2 h,hydrogen,"['Cu', 'Ag 0-2.0 wt.%']",nr,yes,<3 um (Mo grains),read,10.1016/j.jallcom.2015.10.098,Press+sinter (conventional PM),
+P223,"['chemical powder synthesis', 'press-and-sinter']",1200.0,2 h,hydrogen,['Cu 30 wt.%'],yes,yes,,read,,,
+P224,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",800.0,5 min,vacuum,"['W 30 wt%', 'Cu 20 wt%']",nr,nr,,read,10.1016/j.jallcom.2018.10.192,Press+sinter (conventional PM); Hot pressing / HIP; SPS / field-assisted,Cu/Ag/Au; W/Re/Nb/Ta solid solution
+P225,"['infiltration', 'rolling/forging/annealing']",600.0,1 h,nr,"['Cu 23, 39, 48, 54 vol.%']",nr,nr,,read,10.1016/j.jallcom.2018.10.235,Infiltration; Thermomechanical (rolling/forging/swaging/extrusion),"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC); Carbon nano (graphene, CNT, diamond)"
+P226,"['ball milling/mechanical alloying', 'press-and-sinter', 'other']",1170.0,120 min,argon,"['Cu 30 wt.%', 'Zr 10 wt.%', 'Zr 15 wt.%', 'Zr 20 wt.%']",nr,nr,,read,10.1016/j.jallcom.2020.156120,Press+sinter (conventional PM); Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P227,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1200.0,2 h,hydrogen,['Cu 25 wt%'],nr,nr,,read,10.1016/j.jallcom.2021.160026,"Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P228,"['chemical powder synthesis', 'SPS/field-assisted sintering']",1000.0,30 min,nr,"['Cu 30 wt%', 'Cu 40 wt%']",no,nr,lower than 50 nm (as-synthesised powder),read,10.1016/j.jallcom.2023.168740,"Press+sinter (conventional PM); SPS / field-assisted; Thermomechanical (rolling/forging/swaging/extrusion); Welding/joining/brazing; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray); Coating/thin film",Cu/Ag/Au
+P229,"['ball milling/mechanical alloying', 'hot pressing/HIP', 'rolling/forging/annealing']",950.0,2 h,vacuum,['Cu 50 wt%'],nr,nr,,read,10.1016/j.jallcom.2023.168997,Hot pressing / HIP; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC); Carbon nano (graphene, CNT, diamond)"
+P230,"['chemical powder synthesis', 'infiltration', 'rolling/forging/annealing']",750.0,,nr,['Cu 30 wt%'],nr,nr,,read,10.1016/j.jallcom.2023.173156,"Press+sinter (conventional PM); Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Chemical/powder synthesis (sol-gel, co-reduction, spray)","Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P231,"['chemical powder synthesis', 'hot pressing/HIP']",950.0,10 min,nr,['Cu 25 wt%'],nr,yes,,read,10.1016/j.jallcom.2025.181997,"Press+sinter (conventional PM); Hot pressing / HIP; SPS / field-assisted; Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray); Coating/thin film","Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P232,"['ball milling/mechanical alloying', 'laser or EB additive manufacturing (LPBF, DED)']",,melt,nr,['Mo 25 wt% (in Cu matrix)'],nr,yes,10-15 nm (interface diffusion layer),read,,,
+P233,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1150.0,1.5 h,hydrogen,['Cu'],nr,nr,10-50 nm (powder),read,10.1016/j.matchemphys.2014.08.026,"Press+sinter (conventional PM); Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)",
+P234,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",950.0,5 min,vacuum,"['W 40-50 wt%', 'Cu 5-15 wt%']",nr,nr,~1.2 um (milled powder),read,10.1016/j.matchemphys.2022.125887,SPS / field-assisted; Infiltration,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P235,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1250.0,2 h,hydrogen,"['Cu 30 wt%', 'Fe 0.4-2.2 wt%']",nr,nr,,read,,,
+P236,"['other', 'infiltration']",1200.0,2 h,vacuum,['Cu up to 68%'],yes,nr,nanometer-size Mo particulates in Cu,read,10.1016/j.matdes.2015.09.062,,Cu/Ag/Au
+P237,"['chemical powder synthesis', 'infiltration', 'rolling/forging/annealing']",1350.0,90 min,hydrogen,['Cu 30 wt%'],yes,nr,0.7 um (interface transition zone),read,10.1016/j.msea.2024.147276,Infiltration; Thermomechanical (rolling/forging/swaging/extrusion),"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P238,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)', 'rolling/forging/annealing']",1050.0,4 h,argon,['Cu 20 wt%'],nr,nr,80 nm (diffusion layer),read,10.1016/j.msea.2025.149194,Press+sinter (conventional PM); Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P239,"['other', 'SPS/field-assisted sintering']",,,vacuum,['Cu 30 wt%'],nr,nr,agglomerates 20 um and larger,read,10.1051/matecconf/201714101036,SPS / field-assisted,
+P240,"['chemical powder synthesis', 'press-and-sinter', 'hot pressing/HIP']",1400.0,30 min,hydrogen,"['Cu 10 wt%', 'Cu 20 wt%']",nr,no,Mo dispersed phase 300-700 nm,read,10.1080/10426919608947549,Press+sinter (conventional PM); Infiltration; Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P241,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",900.0,15 min,nr,['Cu (matrix)'],nr,yes,200-300 nm,read,10.1088/1757-899X/558/1/012024,SPS / field-assisted; Thermomechanical (rolling/forging/swaging/extrusion); Mechanical alloying / ball milling,"Carbides (TZM, MHC, TiC, ZrC); Carbon nano (graphene, CNT, diamond)"
+P242,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",950.0,10 min,nr,['Cu (Cu/Mo 1:1)'],nr,nr,,read,10.1134/S1990793116060269,SPS / field-assisted; Welding/joining/brazing; Mechanical alloying / ball milling,
+P243,"['other', 'SPS/field-assisted sintering']",1100.0,10 min,vacuum,['Cu 30%'],yes,nr,,read,10.18323/2073-5073-2019-3-40-46,SPS / field-assisted,Cu/Ag/Au
+P244,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",900.0,1.8 ks,nr,['Cu 50-80 mass%'],nr,nr,,read,10.2497/jjspm.65.465,SPS / field-assisted; Mechanical alloying / ball milling,
+P245,['rolling/forging/annealing'],,,nr,['Cu 30%'],nr,nr,0.5-1.0 um (amorphous interlayer),read,10.3390/ma17163989,Infiltration; Thermomechanical (rolling/forging/swaging/extrusion); Coating/thin film,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P246,"['SPS/field-assisted sintering', 'press-and-sinter (H2 or vacuum furnace)', 'infiltration']",1000.0,,vacuum,['Cu 20-40 wt%'],nr,nr,,read,10.4236/jmmce.2021.91004,Press+sinter (conventional PM); SPS / field-assisted; Infiltration; Welding/joining/brazing,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P247,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",1000.0,4 min,vacuum,['Cu 5-20 wt%'],no,nr,,read,10.4313/JKEM.2016.29.8.516,"SPS / field-assisted; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)",Cu/Ag/Au
+P248,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",1000.0,15 min,vacuum,['Cu 5-20 wt%'],no,nr,7.1-8.6 um (milled powder),read,10.5370/KIEE.2017.66.11.1600,"SPS / field-assisted; Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray); Coating/thin film",Cu/Ag/Au
+P249,"['chemical powder synthesis', 'press-and-sinter (H2 or vacuum furnace)']",1150.0,2 h,hydrogen,['Cu 15 wt%'],nr,yes,~100 nm (powder),read,,,
+P250,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",975.0,5 min,vacuum,"['W 45 wt%', 'Cu 10 wt%']",nr,nr,,read,10.1016/j.jallcom.2018.07.137,Press+sinter (conventional PM),Cu/Ag/Au
+P251,"['ball milling/mechanical alloying', 'SPS/field-assisted sintering']",975.0,5 min,vacuum,"['W 45 (mass ratio 45:45:10)', 'Cu 10 (mass ratio 45:45:10)']",nr,nr,,read,10.1016/j.jallcom.2019.01.297,Press+sinter (conventional PM); SPS / field-assisted,"Cu/Ag/Au; Carbides (TZM, MHC, TiC, ZrC)"
+P252,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1350.0,2 h,hydrogen,"['Cu 18 wt%', 'Ni 1-2.5 wt%']",yes,yes,,read,,,
+P253,"['ball milling/mechanical alloying', 'press-and-sinter (H2 or vacuum furnace)']",1600.0,,nr,"['Y2O3', 'TiC']",nr,no,~230 nm Y-Ti-O-C at GBs; <100 nm intragranular,read,10.1007/s12613-022-2462-z,"Mechanical alloying / ball milling; Chemical/powder synthesis (sol-gel, co-reduction, spray)","Carbides (TZM, MHC, TiC, ZrC); Oxides (La2O3, Y2O3, ZrO2)"
+P260,['other'],,,nr,[],nr,nr,,read,,,
+P261,['other'],,,nr,['Cu 10-50 mass%'],nr,nr,,read,,,
+P263,['other'],,,nr,[],nr,nr,,read,,,
+P264,['other'],,,nr,['Cu 5-50 mass%'],nr,nr,,read,,,
