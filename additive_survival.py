@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Additive survival in molybdenum processing routes: a thermodynamic and kinetic map
-validated against the literature  --  calculation code.
+--  calculation code.
 
 Reproduces every computed table of the article from the NIST-JANAF tables in data/janaf
 and the parameters listed below:

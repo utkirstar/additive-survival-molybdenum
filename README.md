@@ -1,7 +1,7 @@
 # Additive survival in molybdenum processing routes
 
 Code and data for the article *"Additive survival in molybdenum processing routes: a thermodynamic
-and kinetic map validated against the literature"* (submitted to Computational Materials Science).
+and kinetic map"* (submitted to Computational Materials Science).
 
 The script `additive_survival.py` recomputes every calculated table of the article from the
 thermodynamic data in `data/` and the model parameters written at the top of each section of
