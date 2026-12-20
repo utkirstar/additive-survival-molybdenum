@@ -1,0 +1,8 @@
+add,route,T_C,hold_s,Cu_wt,S_ideal,S_separate_phase,ref
+Cu,H2 sintering,1100,5400,25,0.988,0.965,wang2014
+Cu,H2 sintering,1200,7200,30,0.904,0.774,wang2016
+Cu,H2 sintering,1350,7200,18,0.358,0.016,guo2012
+Cu,H2 infiltration,1350,5400,30,0.462,0.14,ma2024
+Cu,H2 sintering,1450,3600,20,0.147,0.001,johnson2001
+Cu,SPS,1000,1800,20,1.0,0.998,reddy2023
+Cu,SPS,1000,240,20,1.0,1.0,lee2016
