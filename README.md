@@ -1,7 +1,7 @@
-# Additive survival in molybdenum processing routes
+﻿# Additive survival in molybdenum processing routes
 
 Code and data for the article *"Additive survival in molybdenum processing routes: a thermodynamic
-and kinetic map"* (submitted to Computational Materials Science).
+and kinetic map"*.
 
 The script `additive_survival.py` recomputes every calculated table of the article from the
 thermodynamic data in `data/` and the model parameters written at the top of each section of
@@ -21,6 +21,7 @@ in this repository are the output used in the article.
 | 2 | Equilibrium pH2O/pH2 and pO2 for reduction of each oxide by hydrogen | `H2_reduction_equilibrium.csv` |
 | 3 | Pure-element vapour pressures; Langmuir depletion time of a dilute ideal solute | `Vapour_pressure_Pa.csv`, `Evaporation_depletion_time_s.csv` |
 | 4 | Retained fraction of 17 additives in 7 processing routes (Langmuir evaporation, gas-film limit under 1 atm Ar for arc melting, Cu as a separate phase of unit activity) and comparison with literature outcomes | `survival_map.csv`, `survival_map_literature_check.csv`, `validation_per_paper.csv` |
+| 6 | Effect of powder and particle characteristics: retention versus escape depth of the compact and Cu content; doubling time versus initial dispersoid radius (`powder_characteristics.py`, Fig. 5 by `fig5_powder.py`) | `powder_escape_depth_retention.csv`, `powder_dispersoid_size_doubling_time_s.csv` |
 | 5 | Lifshitz–Slyozov–Wagner coarsening of oxide dispersoids by lattice diffusion; carbide coarsening rate relative to TiC | `Coarsening_doubling_time_s.csv`, `Carbide_coarsening_rate_vs_TiC.csv` |
 
 ## Data
@@ -61,3 +62,4 @@ distributed under the terms of NIST.
 
 Utkirjon B. Sharopov, S.A. Azimov Physical-Technical Institute of Uzbekistan Academy of Sciences,
 utkirstar@gmail.com
+
